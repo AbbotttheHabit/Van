@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Van Stock">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f2a43">
+<meta name="format-detection" content="telephone=no">
+<title>Van Inventory</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <button id="back" class="hbtn" aria-label="Back" hidden></button>
+  <h1 id="title">Van Inventory</h1>
+  <a id="gear" class="hbtn" href="#/settings" aria-label="Settings and backup"></a>
+</header>
+<div id="install" hidden><b>Install first:</b> tap Share, then “Add to Home Screen”. Enter your inventory in the installed app, because Safari and the app keep separate data.</div>
+<main id="main"><p class="empty">Loading…</p></main>
+<nav aria-label="Sections"></nav>
+<div id="sheet" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>This app needs JavaScript.</noscript>
+<script src="catalog.js"></script>
+<script src="db.js"></script>
+<script src="files.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
